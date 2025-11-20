@@ -29,7 +29,7 @@ const About = () => {
           </p>
           {/* Resume Button  */}
           <a
-            href="https://drive.google.com/file/d/1_pLl2wjYVCU-wnqXIhjhYr0YC0SJXvwv/view?usp=sharing"
+            href="https://drive.google.com/file/d/1mYUFUshjt0qiGtAKrd6keiEjyqMAdeIH/view?usp=sharing"
             target="-blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105 border border-solid bg-blue-600"

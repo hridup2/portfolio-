@@ -11,7 +11,6 @@ import githubLogo from "./assets/skills/github.png";
 import vscodeLogo from "./assets/skills/vscode.png";
 import postmanLogo from "./assets/skills/postman.png";
 
-
 // Education Section Logo's
 import buddhaAcademyLogo from "./assets/education/buddhaAcademy.png";
 import lawrenceLogo from "./assets/education/St.lawrence.png";
@@ -94,8 +93,7 @@ export const projects = [
       "A powerful and user-friendly React.js application designed to book and view the information about the possible destination",
     image: travelLogo,
     tags: ["React js", "Springboot", "API"],
-    github:
-      "https://github.com/codingmastr/GitHub-Profile-Search-App-Using-React-JS",
+    github: "https://github.com/hridup2/travelNepal_backend",
     // webapp: "https://githubprofiledetective.netlify.app/",
   },
 ];
